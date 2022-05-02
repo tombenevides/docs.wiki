@@ -1,6 +1,6 @@
-# Como configurar ORACLE (oci + instantclient) para Aplicações PHP
+# How to configure ORACLE (oci + instantclient) for PHP applications
 
-Este texto tem por objetivo guiar a instalação e configuração do **InstantClient** da Oracle, responsável por mediar as conexões com bancos de dados Oracle. Abaixo seguem os passos necessários:
+This howto tends to guide the install and configuration of Oracle **InstantClient**, responsible for mediar the connections between Oracle databases. Follow the steps below:
 
 > Este tutorial adotou a versão 7.2 do PHP. Caso sua versão seja diferente, faça as adaptações necessárias.
 >
